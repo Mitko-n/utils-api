@@ -1,0 +1,22 @@
+THIRD-PARTY SPECIFICATIONS AND TRADEMARK NOTICE
+=================================================
+
+1. Project License Scope (MIT)
+------------------------------
+The MIT License in the accompanying LICENSE file applies to the original source
+code and documentation authored for this project (`src/utils_api/`, `README.md`, and
+`docs/`).
+
+2. Proprietary Credentials & Environment Data
+---------------------------------------------
+Any local credential files or environment-specific data files used alongside
+this library (such as `.credentials/config.ini` or tenant/export CSVs) contain
+proprietary or sensitive operational data, are excluded from source
+distribution, and are not covered by the MIT License.
+
+3. Trademarks & Non-Affiliation
+-------------------------------
+This project (`utils-api`) is an independent utility library and is not
+affiliated with, endorsed by, sponsored by, or supported by any third-party
+vendor. Any vendor or product names referenced in documentation remain the
+trademarks or registered trademarks of their respective owners.
